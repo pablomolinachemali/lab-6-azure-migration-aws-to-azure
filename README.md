@@ -14,9 +14,6 @@
 ### Watch me explain this lab!
 🎬 [Watch the video explanation on Loom](https://www.loom.com/share/1745c9bd5a3749008061f905c88c2baf)
 
-### Watch the walkthrough of this lab!
-[Watch the walkthrough presentation](file:///Users/isaac/Downloads/Walkthrough.html)
-
 ---
 
 ## 📋 Table of Contents
