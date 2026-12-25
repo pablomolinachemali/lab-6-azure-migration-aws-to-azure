@@ -5,6 +5,12 @@
 **Difficulty:** Intermediate  
 **Status:** Infrastructure and assessment completed | Replication registration pending
 
+### Watch me explain this lab!
+🎬 [Watch the video explanation on Loom](https://www.loom.com/share/1745c9bd5a3749008061f905c88c2baf)
+
+### Watch the walkthrough of this lab!
+[Watch the walkthrough presentation](file:///Users/isaac/Downloads/Walkthrough.html)
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
